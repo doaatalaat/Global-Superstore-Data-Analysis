@@ -1,4 +1,3 @@
-
 # Global Superstore | End-to-End Data Analysis
 
 ## Project Overview
